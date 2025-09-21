@@ -1,4 +1,4 @@
-# 🧳 Travel Assistant AI (Santai)
+# 🧳 Travel Assistant AI 
 
 Hai! Ini project kecil buat nemenin kamu mikirin itinerary jalan-jalan.\
 Simple banget: masukin pertanyaan, si bot jawab dengan gaya santai ala
